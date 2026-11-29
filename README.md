@@ -1,15 +1,34 @@
 # Esoham Abalo
 
-**Software Quality Assurance • ERP & Business Systems • AI Output Evaluation**
+**Software QA · Technical Support · ERP & Business Systems · Applied AI**
 
-I bring together **software QA experience at Pitney Bowes** and current **Infor ERP/inventory operations at Low Temp Industries**. I investigate discrepancies, test system behavior, and build documented, independent prototypes for manufacturing workflows, browser/API QA, and AI-output evaluation. I'm especially interested in QA Analyst, ERP/Business Systems Analyst, and project/product operations opportunities.
+I investigate technical problems, validate software and build practical applications. My professional background combines software QA at Pitney Bowes with Infor ERP and inventory operations at Low Temp Industries.
 
-**Portfolio:** [Explore interactive projects](https://esoham.github.io/) · **Resume:** [View or print](https://esoham.github.io/resume.html) · **Contact:** [Email](mailto:Esoham@yahoo.com)
+[**Explore my live portfolio**](https://esoham.github.io/#projects) · [Resume](https://esoham.github.io/resume.html) · [Email](mailto:Esoham@yahoo.com)
 
-**Hiring for AI Generalist or AI Evaluation?** [AI Generalist evidence map](AI_GENERALIST_EVIDENCE.md) · [Annotated AI evaluation work sample](AI_EVALUATION_WORK_SAMPLE.md) — project evidence, test methodology, and a realistic illustrative grading exercise.
+## Featured applications — explore my work
 
+### [Vanessa Voice AI](https://github.com/Esoham/vanessa-voice-ai)
+React / Node.js voice AI integration prototype with a dashboard and Vapi integration.
 
-## Three projects to review first
+[![Vanessa application screenshot](https://raw.githubusercontent.com/Esoham/vanessa-voice-ai/main/vanessa_AL.png)](https://github.com/Esoham/vanessa-voice-ai)
+
+[View case study](https://esoham.github.io/projects/vanessa-ai.html) · [Source code](https://github.com/Esoham/vanessa-voice-ai)
+
+| Application | What it demonstrates | Explore |
+| --- | --- | --- |
+| **Meridian ERP** | Manufacturing workflows, purchasing, inventory, BOMs, work orders and quality controls | [Case study](https://esoham.github.io/projects/meridian-erp.html) · [Code](https://github.com/Esoham/Meridian-ERP) |
+| **ApartmentFinder** | Interactive rental search and affordability comparison with sample data | [Try demo](https://esoham.github.io/projects/apartmentfinder/) · [Code](https://github.com/Esoham/ApartmentFinder) |
+| **MerchantFlow** | Fulfillment risk dashboard and exception resolution | [Try demo](https://esoham.github.io/projects/merchantflow/) · [Code](https://github.com/Esoham/merchantflow) |
+| **ResolveIQ** | Customer support case triage, ownership and status tracking | [Try demo](https://esoham.github.io/projects/resolveiq/) · [Case study](https://github.com/Esoham/Esoham.github.io/blob/main/projects/resolveiq/CASE_STUDY.md) |
+| **SentinelWatch** | Defensive security alert investigation and identity-control review | [Try demo](https://esoham.github.io/projects/sentinelwatch-console.html) · [Code](https://github.com/Esoham/SentinelWatch-SOC-Lab) |
+| **ChangeGuard MFG** | AI-assisted engineering change reconciliation and human review | [Case study](https://esoham.github.io/projects/changeguard.html) · [Code](https://github.com/Esoham/ChangeGuard_MFG_SUBMIT_READY_FLAT-) |
+
+## Quality engineering & AI evaluation evidence
+
+**Hiring for AI Generalist or AI Evaluation?** [AI Generalist evidence map](AI_GENERALIST_EVIDENCE.md) · [Annotated AI evaluation work sample](AI_EVALUATION_WORK_SAMPLE.md).
+
+### Three technical case studies
 
 | Project | Evidence you can inspect | Direct review |
 | --- | --- | --- |
@@ -23,7 +42,7 @@ I bring together **software QA experience at Pitney Bowes** and current **Infor 
 
 **Professional background:** Current Infor ERP job-order/material validation, inventory reconciliation and cross-team issue resolution at Low Temp Industries; previous software QA testing at Pitney Bowes. Software testing training and internship practice in 2021. The independent prototypes above are not employer projects or production client systems.
 
-## Supporting projects (explore after the three above)
+## Additional project evidence
 
 - [Hacker News Sorting Validator](https://github.com/Esoham/qa_wolf_take_home) — Playwright pagination, exact-100 validation, duplicate detection and mocked browser regression cases; optional live-site run.
 - [ChangeGuard MFG](https://github.com/Esoham/ChangeGuard_MFG_SUBMIT_READY_FLAT-) — engineering-change evidence reconciliation with a human decision gate.
