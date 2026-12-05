@@ -23,6 +23,7 @@ React / Node.js voice AI integration prototype with a dashboard and Vapi integra
 | **ResolveIQ** | Customer support case triage, ownership and status tracking | [Try demo](https://esoham.github.io/projects/resolveiq/) · [Case study](https://github.com/Esoham/Esoham.github.io/blob/main/projects/resolveiq/CASE_STUDY.md) |
 | **SentinelWatch** | Defensive security alert investigation and identity-control review | [Try demo](https://esoham.github.io/projects/sentinelwatch-console.html) · [Code](https://github.com/Esoham/SentinelWatch-SOC-Lab) |
 | **ChangeGuard MFG** | AI-assisted engineering change reconciliation and human review | [Case study](https://esoham.github.io/projects/changeguard.html) · [Code](https://github.com/Esoham/ChangeGuard_MFG_SUBMIT_READY_FLAT-) |
+| **Inventory Reconciliation Dashboard** | DuckDB SQL and Streamlit compare ERP and physical counts by part, revision, and bin using fictional data | [Portfolio preview](https://esoham.github.io/projects/changeguard.html#inventory-dashboard) · [Code and setup](https://github.com/Esoham/ChangeGuard_MFG_SUBMIT_READY_FLAT-/tree/main/inventory_dashboard) |
 
 ## Quality engineering & AI evaluation evidence
 
