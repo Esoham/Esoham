@@ -86,7 +86,7 @@ Reviewers should **log failure modes**, not rely only on a numeric total. A crit
 
 ## Related implemented projects
 
-- [ChangeGuard MFG — rules, evaluation, and verifier](https://github.com/Esoham/ChangeGuard_MFG_SUBMIT_READY_FLAT-)
+- [ChangeGuard MFG — rules, evaluation, and verifier](https://esoham.github.io/projects/changeguard.html)
 - [Vanessa Voice AI — application integration and workflow](https://github.com/Esoham/vanessa-voice-ai)
 - [VerityFlow — metric definitions and data-quality checks](https://github.com/Esoham/verityflow-sql)
 

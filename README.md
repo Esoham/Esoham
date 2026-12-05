@@ -22,8 +22,8 @@ React / Node.js voice AI integration prototype with a dashboard and Vapi integra
 | **MerchantFlow** | Fulfillment risk dashboard and exception resolution | [Try demo](https://esoham.github.io/projects/merchantflow/) · [Code](https://github.com/Esoham/merchantflow) |
 | **ResolveIQ** | Customer support case triage, ownership and status tracking | [Try demo](https://esoham.github.io/projects/resolveiq/) · [Case study](https://github.com/Esoham/Esoham.github.io/blob/main/projects/resolveiq/CASE_STUDY.md) |
 | **SentinelWatch** | Defensive security alert investigation and identity-control review | [Try demo](https://esoham.github.io/projects/sentinelwatch-console.html) · [Code](https://github.com/Esoham/SentinelWatch-SOC-Lab) |
-| **ChangeGuard MFG** | AI-assisted engineering change reconciliation and human review | [Case study](https://esoham.github.io/projects/changeguard.html) · [Code](https://github.com/Esoham/ChangeGuard_MFG_SUBMIT_READY_FLAT-) |
-| **Inventory Reconciliation Dashboard** | DuckDB SQL and Streamlit compare ERP and physical counts by part, revision, and bin using fictional data | [Portfolio preview](https://esoham.github.io/projects/changeguard.html#inventory-dashboard) · [Code and setup](https://github.com/Esoham/ChangeGuard_MFG_SUBMIT_READY_FLAT-/tree/main/inventory_dashboard) |
+| **ChangeGuard MFG** | AI-assisted engineering change reconciliation and human review | [Case study](https://esoham.github.io/projects/changeguard.html) |
+| **Inventory Reconciliation Dashboard** | DuckDB SQL and Streamlit compare ERP and physical counts by part, revision, and bin using fictional data | [Portfolio preview](https://esoham.github.io/projects/changeguard.html#inventory-dashboard) |
 
 ## Quality engineering & AI evaluation evidence
 
@@ -46,7 +46,7 @@ React / Node.js voice AI integration prototype with a dashboard and Vapi integra
 ## Additional project evidence
 
 - [Hacker News Sorting Validator](https://github.com/Esoham/qa_wolf_take_home) — Playwright pagination, exact-100 validation, duplicate detection and mocked browser regression cases; optional live-site run.
-- [ChangeGuard MFG](https://github.com/Esoham/ChangeGuard_MFG_SUBMIT_READY_FLAT-) — engineering-change evidence reconciliation with a human decision gate.
+- [ChangeGuard MFG](https://esoham.github.io/projects/changeguard.html) — engineering-change evidence reconciliation with a human decision gate.
 - [Vanessa Voice AI](https://github.com/Esoham/vanessa-voice-ai) — React/Node.js voice AI integration prototype.
 - [SentinelWatch](https://github.com/Esoham/SentinelWatch-SOC-Lab) — defensive Python SOC lab with synthetic authentication events.
 - [MerchantFlow](https://github.com/Esoham/merchantflow) — fulfillment-triage prototype, PRD, roadmap and QA artifacts.
@@ -56,7 +56,7 @@ React / Node.js voice AI integration prototype with a dashboard and Vapi integra
 
 ### Looking for evidence of applied AI?
 
-- **Model/tool orchestration & guardrails:** [ChangeGuard architecture, contracts, and evaluations](https://github.com/Esoham/ChangeGuard_MFG_SUBMIT_READY_FLAT-/blob/main/docs/AGENT_CONTRACTS.md).
+- **Model/tool orchestration & guardrails:** [ChangeGuard public case study](https://esoham.github.io/projects/changeguard.html).
 - **AI-powered product integration:** [Vanessa Voice AI](https://github.com/Esoham/vanessa-voice-ai) combines an application UI, API services, and voice AI.
 - **Evaluation mindset:** Project READMEs include reproducible instructions, synthetic test fixtures, limitations, and human-review boundaries where applicable.
 - **Operational problem-solving:** [MerchantFlow](https://github.com/Esoham/merchantflow), [VerityFlow](https://github.com/Esoham/verityflow-sql), and [FluxPilot](https://github.com/Esoham/fluxpilot-automation) connect technical implementation to practical workflow decisions.

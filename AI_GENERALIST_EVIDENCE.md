@@ -10,17 +10,14 @@ AI Generalist is not a single job description. Some roles focus on **reviewing m
 
 ## 1. Building and testing AI-assisted workflows
 
-**Project:** [ChangeGuard MFG](https://github.com/Esoham/ChangeGuard_MFG_SUBMIT_READY_FLAT-)
+**Project:** [ChangeGuard MFG](https://esoham.github.io/projects/changeguard.html)
 
 **Scenario:** Before releasing a manufacturing engineering change, evidence from BOMs, inventory, purchase orders, work orders, and quality documents must agree.
 
 **Solution approach:** Combine read-only tool access, configurable model-assisted evidence-source selection, deterministic business rules, an independent verifier, and a human approval gate.
 
 **Inspectable evidence:**
-- [Five-minute walkthrough](https://github.com/Esoham/ChangeGuard_MFG_SUBMIT_READY_FLAT-/blob/main/docs/JUDGE_WALKTHROUGH.md)
-- [Agent contracts, tool permissions, and stopping rules](https://github.com/Esoham/ChangeGuard_MFG_SUBMIT_READY_FLAT-/blob/main/docs/AGENT_CONTRACTS.md)
-- [Evaluation plan](https://github.com/Esoham/ChangeGuard_MFG_SUBMIT_READY_FLAT-/blob/main/docs/EVALUATION_PLAN.md)
-- [Reproduction instructions](https://github.com/Esoham/ChangeGuard_MFG_SUBMIT_READY_FLAT-/blob/main/docs/REPRODUCTION.md)
+- [Public case study and fictional example](https://esoham.github.io/projects/changeguard.html)
 
 **Scope:** Included evaluations use synthetic data and should not be read as real-world accuracy or deployment metrics.
 
