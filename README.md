@@ -63,7 +63,7 @@ React / Node.js voice AI integration prototype with a dashboard and Vapi integra
 
 ## Skills and tools
 
-**Programming & data:** Python, JavaScript, SQL, C#, SQLite  
+**Programming & data:** Python, JavaScript, SQL, C#, SQLite, Tableau (coursework exposure)  
 **Applications & AI:** React, Node.js, Express, LLM/voice-AI integrations, tool-based workflows  
 **Quality engineering:** Playwright, Selenium WebDriver, pytest, UI/API testing, regression, test strategy, GitHub Actions, offline AI-output evaluation  
 **Operations & security:** ERP/inventory workflows, exception reconciliation, audit trails, defensive SOC lab exercises
