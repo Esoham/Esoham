@@ -4,7 +4,7 @@
 
 I investigate technical problems, validate software and build practical applications. My professional background combines software QA at Pitney Bowes with Infor ERP and inventory operations at Low Temp Industries.
 
-[**Explore my live portfolio**](https://esoham.github.io/#projects) · [Resume](https://esoham.github.io/resume.html) · [Email](mailto:Esoham@yahoo.com)
+[**Explore my live portfolio**](https://esoham.github.io/#projects) · [Resume](https://esoham.github.io/resume.html) · [Email](mailto:esoohamabalo@gmail.com)
 
 ## Featured applications — explore my work
 
